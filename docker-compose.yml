@@ -1,0 +1,39 @@
+services:
+
+  citizen-db:
+    image: postgres:16
+    container_name: citizen-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: citizen
+    ports:
+      - "5432:5432"
+    networks:
+      - mod2-net
+
+  citizen-spring:
+    build:
+      context: ./citizen-spring
+    container_name: citizen-spring
+    depends_on:
+      - citizen-db
+    networks:
+      - mod2-net
+    expose:
+      - "8081"  
+
+  citizen-gateway:
+    build:
+      context: ./citizen-gateway
+    container_name: citizen-gateway
+    depends_on:
+      - citizen-spring
+    ports:
+      - "8080:8080"  
+    networks:
+      - mod2-net
+
+networks:
+  mod2-net:
+    driver: bridge
