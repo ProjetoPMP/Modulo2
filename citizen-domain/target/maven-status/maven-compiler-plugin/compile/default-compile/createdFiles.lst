@@ -1,0 +1,6 @@
+com\mod2\citizen\domain\usecase\CitizenLoginUseCase.class
+com\mod2\citizen\domain\usecase\CitizenRegisterUseCase.class
+com\mod2\citizen\domain\exception\InvalidCredentialsException.class
+com\mod2\citizen\domain\exception\CitizenNotFoundException.class
+com\mod2\citizen\domain\repository\CitizenCredentialRepository.class
+com\mod2\citizen\domain\model\CitizenAccount.class

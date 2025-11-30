@@ -1,0 +1,6 @@
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\exception\CitizenNotFoundException.java
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\exception\InvalidCredentialsException.java
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\model\CitizenAccount.java
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\repository\CitizenCredentialRepository.java
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\usecase\CitizenLoginUseCase.java
+E:\Ed\modulo2\citizen-domain\src\main\java\com\mod2\citizen\domain\usecase\CitizenRegisterUseCase.java
